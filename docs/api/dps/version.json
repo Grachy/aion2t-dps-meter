@@ -1,6 +1,6 @@
 {
-    "version": "1.1.60",
-    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.60-x64.exe",
-    "notes": "Improve player identification, combat power and summon damage attribution. Filter skills by the selected player in live and saved fights. Add boss attack uptime, an enrage estimate and timed training dummy rounds.",
-    "sha256": "1451e979d5f2234d437e91882ce1cabc8eded3e0191e89eb7d42d2648cdb325f"
+    "version": "1.1.61",
+    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.61-x64.exe",
+    "notes": "Reset the DPS counter after a Ludra wipe and count damage on the next pull. Recognize Sanctuary bosses on all three difficulties, include ten-player raids in AUTO, and recheck Premium every 15 minutes on linked devices.",
+    "sha256": "5184570121bcc9522e84462b88ff8f0e656861b42a53e957c7148d16e39c39ee"
 }
