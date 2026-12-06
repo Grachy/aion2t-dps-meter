@@ -1,6 +1,6 @@
 {
-    "version": "1.1.61",
-    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.61-x64.exe",
-    "notes": "Reset the DPS counter after a Ludra wipe and count damage on the next pull. Recognize Sanctuary bosses on all three difficulties, include ten-player raids in AUTO, and recheck Premium every 15 minutes on linked devices.",
-    "sha256": "5184570121bcc9522e84462b88ff8f0e656861b42a53e957c7148d16e39c39ee"
+    "version": "1.1.62",
+    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.62-x64.exe",
+    "notes": "Add large hidden cube tracking with separate radar/map filters and blue-and-yellow icons. Add optional personal resource and negative-effect panels, improve boss attempts and Global rDPS attribution, and update combat assist, replay stagger, regional checklists and support recording.",
+    "sha256": "e2521f77b4edc5d7299b8ea29d249fb2ad33a96dfdff5dee192d8a4547899fe7"
 }
