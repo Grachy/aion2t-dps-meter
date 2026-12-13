@@ -3,17 +3,17 @@
   <h1>aion2t.com DPS Meter</h1>
   <p>Real-time DPS overlay for <strong>Aion 2</strong> (PC client)</p>
 
-  [![Version](https://img.shields.io/badge/version-1.1.62-blue)](#download)
+  [![Version](https://img.shields.io/badge/version-1.1.63-blue)](#download)
   [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-lightgrey)](#download)
   [![Website](https://img.shields.io/badge/website-aion2t.com%2Fdps--meter-orange)](https://aion2t.com/dps-meter)
 
-  [**⬇ Download v1.1.62**](https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.62-x64.exe) · [Website](https://aion2t.com/dps-meter) · [Report a Bug](https://github.com/Grachy/aion2t-dps-meter/issues)
+  [**⬇ Download v1.1.63**](https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.63-x64.exe) · [Website](https://aion2t.com/dps-meter) · [Report a Bug](https://github.com/Grachy/aion2t-dps-meter/issues)
 
   Mirrors: [Mega (1.1.59)](https://mega.nz/file/vaYxBDZJ#uGtYbKGEX7_LMlSEjA1eBrYOmq6kjAyL_lsznN5P20w) · [Yandex Disk (1.1.59)](https://disk.yandex.com/d/kUxWNwC7pWj-Jg)
 
-  [Release notes for 1.1.62](docs/release-notes-1.1.62.md) · [All changes in 1.1.47-1.1.49](docs/release-notes-1.1.47-1.1.49.md)
+  [Release notes for 1.1.63](docs/release-notes-1.1.63.md) · [All changes in 1.1.47-1.1.49](docs/release-notes-1.1.47-1.1.49.md)
 
-  Updated December 6, 2026.
+  Updated December 13, 2026.
 
   ---
 
@@ -64,7 +64,7 @@ The Npcap installer itself elevates via UAC automatically — you don't need to 
 
 ### 2. Install the meter
 
-**[⬇ Download aion2t-dps-setup-1.1.62-x64.exe](https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.62-x64.exe)**
+**[⬇ Download aion2t-dps-setup-1.1.63-x64.exe](https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.63-x64.exe)**
 
 Mirrors for 1.1.59: [Mega (1.1.59)](https://mega.nz/file/vaYxBDZJ#uGtYbKGEX7_LMlSEjA1eBrYOmq6kjAyL_lsznN5P20w) · [Yandex Disk (1.1.59)](https://disk.yandex.com/d/kUxWNwC7pWj-Jg)
 
@@ -87,6 +87,12 @@ Mirrors for 1.1.59: [Mega (1.1.59)](https://mega.nz/file/vaYxBDZJ#uGtYbKGEX7_LMl
 |--------|--------|
 | `Ctrl+R` | Reset all DPS data |
 | Drag window edge | Resize overlay |
+
+## What's New in 1.1.63
+
+Keep manual shop stock available to everyone. The background shop parser is now off by default and requires a separate opt-in from Premium users.
+
+[Release notes](docs/release-notes-1.1.63.md)
 
 ## What's New in 1.1.62
 
