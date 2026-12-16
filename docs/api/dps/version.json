@@ -1,6 +1,6 @@
 {
-    "version": "1.1.63",
-    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.63-x64.exe",
-    "notes": "Keep manual shop stock available to everyone. The background shop parser is now off by default and requires a separate opt-in from Premium users.",
-    "sha256": "ed4512c8ef0659dc54344b13f6a228c7c2e6a490ee28aa37a080d90ae66fb142"
+    "version": "1.1.64",
+    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.64-x64.exe",
+    "notes": "Combat Assist now tracks more effects across all nine classes, including Bloodlust. Updated 10v10 PvP team detection, AUTO mode switching and minimap position updates. DPS Meter stores your confirmed Premium expiry date locally and checks for renewal during the final day.",
+    "sha256": "88dfaf2e3e7adfc534343a80e8eaec41294cae935b38f92996d15133a96b6c79"
 }
