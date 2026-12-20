@@ -1,6 +1,6 @@
 {
-    "version": "1.1.64",
-    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.1.64-x64.exe",
-    "notes": "Combat Assist now tracks more effects across all nine classes, including Bloodlust. Updated 10v10 PvP team detection, AUTO mode switching and minimap position updates. DPS Meter stores your confirmed Premium expiry date locally and checks for renewal during the final day.",
-    "sha256": "88dfaf2e3e7adfc534343a80e8eaec41294cae935b38f92996d15133a96b6c79"
+    "version": "1.2.0",
+    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.2.0-x64.exe",
+    "notes": "Combat Assist now has six settings tabs and three independent buff panels. Updated skill descriptions and perks, improved Global damage tracking and shield handling in PvP, and fixed missing fights when starting the meter mid-battle.",
+    "sha256": "6e433a887c0011be72a0ba6af3f670b58d6f022abe67ff9063b45de53999a34e"
 }
