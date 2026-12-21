@@ -1,5 +1,5 @@
 {
-    "version": "1.2.0",
-    "msiUrl": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.2.0-x64.exe",
-    "sha256": "6e433a887c0011be72a0ba6af3f670b58d6f022abe67ff9063b45de53999a34e"
+    "version": "1.2.1",
+    "msiUrl": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.2.1-x64.exe",
+    "sha256": "640072f2b28f6171b14682c053fa47b68f87f87b71467cd78d8033e02c61cd15"
 }

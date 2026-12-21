@@ -1,6 +1,6 @@
 {
-    "version": "1.2.0",
-    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.2.0-x64.exe",
-    "notes": "Combat Assist now has six settings tabs and three independent buff panels. Updated skill descriptions and perks, improved Global damage tracking and shield handling in PvP, and fixed missing fights when starting the meter mid-battle.",
-    "sha256": "6e433a887c0011be72a0ba6af3f670b58d6f022abe67ff9063b45de53999a34e"
+    "version": "1.2.1",
+    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.2.1-x64.exe",
+    "notes": "The boss enrage countdown is back. Bloodlust refreshes now reset the timer correctly. Shield absorption is credited to the caster and shown separately from healing. PvP history now includes server-reported arena stats.",
+    "sha256": "640072f2b28f6171b14682c053fa47b68f87f87b71467cd78d8033e02c61cd15"
 }
