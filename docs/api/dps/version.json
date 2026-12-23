@@ -1,6 +1,6 @@
 {
-    "version": "1.2.1",
-    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.2.1-x64.exe",
-    "notes": "The boss enrage countdown is back. Bloodlust refreshes now reset the timer correctly. Shield absorption is credited to the caster and shown separately from healing. PvP history now includes server-reported arena stats.",
-    "sha256": "640072f2b28f6171b14682c053fa47b68f87f87b71467cd78d8033e02c61cd15"
+    "version": "1.2.2",
+    "url": "https://raw.githubusercontent.com/Grachy/aion2t-dps-meter/master/docs/aion2t-dps-setup-1.2.2-x64.exe",
+    "notes": "AUTO mode now counts opening hits even when boss or party recognition is delayed. Compare fights side by side, customize 12 new damage columns and open character profiles in a separate window. This update also adds 24 Verteron boss markers and refreshes Global game data.",
+    "sha256": "0d46715fa0b04fe175645684d31d35a6d75d87840c4e6f964c2e6fd86bbd7deb"
 }
